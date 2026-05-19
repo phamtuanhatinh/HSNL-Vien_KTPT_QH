@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tin tức, Dự án & Tiếng nói Chuyên gia | Viện IDEP</title>
+<meta name="description" content="Tổng hợp tin tức, sự kiện, dự án và các bài phân tích chính sách của Viện Kinh tế Phát triển và Quy hoạch (IDEP). Tra cứu, theo dõi đầy đủ hoạt động của Viện.">
+<meta name="keywords" content="Viện IDEP, tin tức IDEP, dự án IDEP, tiếng nói chuyên gia, phân tích chính sách đất đai, hoạt động Viện Kinh tế Phát triển và Quy hoạch">
+<meta name="author" content="Viện Kinh tế Phát triển và Quy hoạch (IDEP)">
+<link rel="canonical" href="https://idep.com.vn/danh-sach.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tin tức, Dự án & Tiếng nói Chuyên gia | Viện IDEP">
+<meta property="og:description" content="Tổng hợp đầy đủ tin tức, dự án và bài phân tích chính sách của Viện IDEP.">
+<meta property="og:image" content="https://idep.com.vn/logo_idep.jpg">
+<meta property="og:url" content="https://idep.com.vn/danh-sach.html">
+<meta property="og:site_name" content="Viện Kinh tế Phát triển và Quy hoạch (IDEP)">
+
+<link rel="icon" type="image/jpeg" href="logo_idep.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+    :root {
+        --navy: #0A2540; --navy-dark: #061829; --navy-light: #1a3a5c;
+        --gold: #C9A961; --gold-light: #D4B876; --gold-dark: #a88a47;
+        --cream: #FAF7F2; --white: #FFFFFF; --gray-100: #E9ECEF;
+        --gray-300: #CED4DA; --gray-600: #6C757D; --gray-800: #343A40;
+        --text-dark: #1a1a1a;
+        --shadow-sm: 0 2px 8px rgba(10,37,64,0.08); --shadow-md: 0 8px 24px rgba(10,37,64,0.12);
+        --shadow-lg: 0 20px 60px rgba(10,37,64,0.18);
+        --font-display: 'Playfair Display', Georgia, serif;
+        --font-body: 'Be Vietnam Pro', -apple-system, sans-serif;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: var(--font-body); color: var(--text-dark); line-height: 1.7; background: var(--cream); }
+
+    .top-bar { background: var(--navy-dark); color: var(--white); padding: 8px 0; font-size: 13px; }
+    .top-bar-content { max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; }
+    .top-bar-info { display: flex; gap: 24px; }
+    .top-bar-info span { display: flex; align-items: center; gap: 8px; }
+    .top-bar-info i { color: var(--gold); }
+    .header { background: var(--white); box-shadow: var(--shadow-sm); border-bottom: 3px solid var(--gold); position: sticky; top: 0; z-index: 100; }
+    .nav-container { max-width: 1280px; margin: 0 auto; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+    .logo-area { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+    .logo-area img { height: 56px; width: auto; }
+    .logo-text .name-vn { font-family: var(--font-display); font-weight: 700; font-size: 16px; color: var(--navy); line-height: 1.1; }
+    .logo-text .name-en { font-size: 11px; color: var(--gray-600); font-style: italic; margin-top: 2px; }
+    .back-btn { background: var(--navy); color: var(--white); padding: 10px 20px; border-radius: 4px; text-decoration: none; font-weight: 500; font-size: 14px; display: inline-flex; align-items: center; gap: 8px; transition: background 0.3s; }
+    .back-btn:hover { background: var(--gold); color: var(--navy-dark); }
+
+    /* PAGE HERO */
+    .page-hero { background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 60%, var(--navy-light) 100%); color: var(--white); padding: 56px 0; text-align: center; position: relative; overflow: hidden; }
+    .page-hero::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle at 20% 30%, rgba(201,169,97,0.15) 0%, transparent 50%); }
+    .page-hero-content { max-width: 800px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 2; }
+    .page-hero h1 { font-family: var(--font-display); font-size: 40px; font-weight: 700; margin-bottom: 12px; }
+    .page-hero p { font-size: 16px; opacity: 0.9; }
+    .page-hero .stat-line { margin-top: 20px; font-size: 14px; color: var(--gold-light); font-weight: 600; letter-spacing: 1px; }
+
+    /* TABS */
+    .tabs-bar { background: var(--white); border-bottom: 1px solid var(--gray-100); position: sticky; top: 89px; z-index: 90; }
+    .tabs-container { max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; gap: 4px; overflow-x: auto; }
+    .tab-btn { background: transparent; border: none; padding: 18px 28px; font-family: var(--font-body); font-size: 15px; font-weight: 600; color: var(--gray-600); cursor: pointer; position: relative; white-space: nowrap; transition: color 0.3s; }
+    .tab-btn::after { content: ''; position: absolute; bottom: 0; left: 20px; right: 20px; height: 3px; background: var(--gold); transform: scaleX(0); transition: transform 0.3s; }
+    .tab-btn.active { color: var(--navy); }
+    .tab-btn.active::after { transform: scaleX(1); }
+    .tab-btn:hover { color: var(--gold-dark); }
+    .tab-btn .count { display: inline-block; background: var(--cream); color: var(--gold-dark); font-size: 12px; padding: 2px 8px; border-radius: 10px; margin-left: 6px; font-weight: 700; }
+    .tab-btn.active .count { background: var(--gold); color: var(--navy-dark); }
+
+    /* TOOLBAR */
+    .toolbar { max-width: 1280px; margin: 32px auto 0; padding: 0 24px; }
+    .search-box { position: relative; margin-bottom: 20px; }
+    .search-box input { width: 100%; padding: 16px 20px 16px 52px; border: 2px solid var(--gray-100); border-radius: 8px; font-family: var(--font-body); font-size: 15px; transition: border-color 0.3s; background: var(--white); }
+    .search-box input:focus { outline: none; border-color: var(--gold); }
+    .search-box i { position: absolute; left: 20px; top: 50%; transform: translateY(-50%); color: var(--gold-dark); font-size: 18px; }
+    .filters { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 8px; }
+    .filter-chip { background: var(--white); border: 1.5px solid var(--gray-100); padding: 8px 18px; border-radius: 20px; font-size: 13.5px; font-weight: 500; color: var(--gray-800); cursor: pointer; transition: all 0.25s; }
+    .filter-chip:hover { border-color: var(--gold); }
+    .filter-chip.active { background: var(--navy); color: var(--white); border-color: var(--navy); }
+    .filter-label { font-size: 13px; color: var(--gray-600); font-weight: 600; margin-right: 4px; }
+    .sort-select { margin-left: auto; padding: 8px 16px; border: 1.5px solid var(--gray-100); border-radius: 8px; font-family: var(--font-body); font-size: 13.5px; color: var(--gray-800); background: var(--white); cursor: pointer; }
+    .result-info { max-width: 1280px; margin: 16px auto 0; padding: 0 24px; font-size: 14px; color: var(--gray-600); }
+    .result-info strong { color: var(--navy); }
+
+    /* GRID */
+    .list-section { max-width: 1280px; margin: 24px auto 0; padding: 0 24px 60px; }
+    .articles-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .article-item { background: var(--white); border-radius: 10px; overflow: hidden; box-shadow: var(--shadow-sm); transition: all 0.4s; display: flex; flex-direction: column; text-decoration: none; color: inherit; }
+    .article-item:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+    .article-thumb { height: 200px; position: relative; overflow: hidden; background: var(--navy); }
+    .article-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
+    .article-item:hover .article-thumb img { transform: scale(1.08); }
+    .article-type { position: absolute; top: 14px; left: 14px; padding: 5px 12px; border-radius: 4px; font-size: 11px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; z-index: 2; }
+    .type-tin-tuc { background: var(--gold); color: var(--navy-dark); }
+    .type-du-an { background: #2d5f3f; color: var(--white); }
+    .type-chuyen-gia { background: var(--navy); color: var(--gold-light); border: 1px solid var(--gold); }
+    .article-body-c { padding: 22px; flex-grow: 1; display: flex; flex-direction: column; }
+    .article-cat { color: var(--gold-dark); font-size: 11.5px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
+    .article-title-c { font-family: var(--font-display); font-size: 18px; color: var(--navy); font-weight: 700; line-height: 1.35; margin-bottom: 10px; }
+    .article-desc { color: var(--gray-600); font-size: 13.5px; line-height: 1.6; margin-bottom: 16px; flex-grow: 1; }
+    .article-foot { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; color: var(--gray-600); padding-top: 14px; border-top: 1px solid var(--gray-100); }
+    .article-foot .date { display: flex; align-items: center; gap: 6px; }
+    .article-foot .date i { color: var(--gold-dark); }
+    .article-foot .readmore { color: var(--navy); font-weight: 600; display: flex; align-items: center; gap: 6px; transition: gap 0.3s; }
+    .article-item:hover .readmore { gap: 10px; color: var(--gold-dark); }
+
+    /* EMPTY STATE */
+    .empty-state { text-align: center; padding: 80px 24px; color: var(--gray-600); }
+    .empty-state i { font-size: 56px; color: var(--gray-300); margin-bottom: 20px; }
+    .empty-state h3 { font-family: var(--font-display); font-size: 22px; color: var(--navy); margin-bottom: 8px; }
+
+    /* PAGINATION */
+    .pagination { display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 48px; }
+    .page-btn { min-width: 42px; height: 42px; border: 1.5px solid var(--gray-100); background: var(--white); border-radius: 8px; font-family: var(--font-body); font-size: 14px; font-weight: 600; color: var(--gray-800); cursor: pointer; transition: all 0.25s; display: flex; align-items: center; justify-content: center; padding: 0 14px; }
+    .page-btn:hover:not(:disabled) { border-color: var(--gold); color: var(--gold-dark); }
+    .page-btn.active { background: var(--navy); color: var(--white); border-color: var(--navy); }
+    .page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    .footer { background: var(--navy-dark); color: var(--white); padding: 40px 0; text-align: center; font-size: 14px; margin-top: 40px; }
+    .footer p { opacity: 0.85; margin-bottom: 8px; }
+    .footer a { color: var(--gold); text-decoration: none; }
+
+    @media (max-width: 1024px) { .articles-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 768px) {
+        .top-bar-info { display: none; }
+        .articles-grid { grid-template-columns: 1fr; }
+        .page-hero h1 { font-size: 28px; }
+        .tabs-bar { top: 89px; }
+        .sort-select { margin-left: 0; width: 100%; }
+        .tab-btn { padding: 16px 18px; font-size: 14px; }
+    }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="top-bar-content">
+        <div class="top-bar-info">
+            <span><i class="fa-solid fa-location-dot"></i>Ô số 7-ĐG1, Đại Mỗ, Hà Nội</span>
+            <span><i class="fa-solid fa-phone"></i>081.623.1059</span>
+            <span><i class="fa-solid fa-envelope"></i>vienkinhteptqh@gmail.com</span>
+        </div>
+        <div></div>
+    </div>
+</div>
+
+<header class="header">
+    <div class="nav-container">
+        <a href="index.html" class="logo-area">
+            <img src="logo_idep.jpg" alt="IDEP Logo" />
+            <div class="logo-text">
+                <div class="name-vn">VIỆN KINH TẾ PHÁT TRIỂN VÀ QUY HOẠCH</div>
+                <div class="name-en">Institute of Development Economics and Planning</div>
+            </div>
+        </a>
+        <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Về trang chủ</a>
+    </div>
+</header>
+
+<section class="page-hero">
+    <div class="page-hero-content">
+        <h1 id="pageTitle">Trung tâm Tin tức & Hoạt động</h1>
+        <p id="pageDesc">Tổng hợp đầy đủ tin tức, dự án và bài phân tích chính sách của Viện IDEP</p>
+        <div class="stat-line" id="statLine">Đang tải dữ liệu...</div>
+    </div>
+</section>
+
+<div class="tabs-bar">
+    <div class="tabs-container">
+        <button class="tab-btn active" data-tab="all">Tất cả</button>
+        <button class="tab-btn" data-tab="tin-tuc">📰 Tin tức & Sự kiện <span class="count" id="cnt-tin-tuc">0</span></button>
+        <button class="tab-btn" data-tab="du-an">📊 Dự án <span class="count" id="cnt-du-an">0</span></button>
+        <button class="tab-btn" data-tab="chuyen-gia">🎓 Tiếng nói Chuyên gia <span class="count" id="cnt-chuyen-gia">0</span></button>
+    </div>
+</div>
+
+<div class="toolbar">
+    <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="searchInput" placeholder="Tìm kiếm theo tiêu đề, nội dung, địa điểm... (VD: Hải Thịnh, Quảng Ninh, đất đai)">
+    </div>
+    <div class="filters">
+        <span class="filter-label">Chủ đề:</span>
+        <div id="topicFilters" style="display:flex; gap:12px; flex-wrap:wrap;"></div>
+        <select class="sort-select" id="sortSelect">
+            <option value="moi">Mới nhất</option>
+            <option value="cu">Cũ nhất</option>
+        </select>
+    </div>
+</div>
+
+<div class="result-info" id="resultInfo"></div>
+
+<section class="list-section">
+    <div class="articles-grid" id="articlesGrid"></div>
+    <div class="pagination" id="pagination"></div>
+</section>
+
+<footer class="footer">
+    <div>
+        <p>© 2026 Viện Kinh tế Phát triển và Quy hoạch (IDEP). Bản quyền thuộc về Viện.</p>
+        <p><a href="index.html">Trang chủ</a> | <a href="index.html#about">Về Viện</a> | <a href="index.html#contact">Liên hệ</a></p>
+    </div>
+</footer>
+
+<script src="bai-viet.js"></script>
+<script>
+    // ===== STATE =====
+    let currentTab = 'all';
+    let currentTopic = 'all';
+    let currentSort = 'moi';
+    let currentSearch = '';
+    let currentPage = 1;
+    const PER_PAGE = 9;
+
+    const TYPE_LABELS = { 'tin-tuc': 'Tin tức', 'du-an': 'Dự án', 'chuyen-gia': 'Chuyên gia' };
+
+    // Đọc tham số URL (cho phép link trực tiếp đến tab, vd: danh-sach.html?tab=chuyen-gia)
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('tab')) currentTab = urlParams.get('tab');
+
+    // ===== ĐẾM SỐ LƯỢNG =====
+    function updateCounts() {
+        const counts = { 'tin-tuc': 0, 'du-an': 0, 'chuyen-gia': 0 };
+        DANH_SACH_BAI_VIET.forEach(b => { if (counts[b.loai] !== undefined) counts[b.loai]++; });
+        document.getElementById('cnt-tin-tuc').textContent = counts['tin-tuc'];
+        document.getElementById('cnt-du-an').textContent = counts['du-an'];
+        document.getElementById('cnt-chuyen-gia').textContent = counts['chuyen-gia'];
+        document.getElementById('statLine').textContent =
+            `${DANH_SACH_BAI_VIET.length} bài viết · ${counts['tin-tuc']} tin tức · ${counts['du-an']} dự án · ${counts['chuyen-gia']} bài phân tích`;
+    }
+
+    // ===== LẤY DANH SÁCH CHỦ ĐỀ THEO TAB =====
+    function getTopics() {
+        const topics = new Set();
+        DANH_SACH_BAI_VIET.forEach(b => {
+            if (currentTab === 'all' || b.loai === currentTab) {
+                if (b.chuDe) topics.add(b.chuDe);
+            }
+        });
+        return ['all', ...Array.from(topics).sort()];
+    }
+
+    function renderTopicFilters() {
+        const topics = getTopics();
+        const container = document.getElementById('topicFilters');
+        container.innerHTML = topics.map(t =>
+            `<button class="filter-chip ${t === currentTopic ? 'active' : ''}" data-topic="${t}">${t === 'all' ? 'Tất cả' : t}</button>`
+        ).join('');
+        container.querySelectorAll('.filter-chip').forEach(chip => {
+            chip.addEventListener('click', () => {
+                currentTopic = chip.dataset.topic;
+                currentPage = 1;
+                render();
+            });
+        });
+    }
+
+    // ===== LỌC + SẮP XẾP =====
+    function getFiltered() {
+        let list = DANH_SACH_BAI_VIET.filter(b => {
+            if (currentTab !== 'all' && b.loai !== currentTab) return false;
+            if (currentTopic !== 'all' && b.chuDe !== currentTopic) return false;
+            if (currentSearch) {
+                const q = currentSearch.toLowerCase();
+                const haystack = (b.tieuDe + ' ' + b.moTa + ' ' + (b.diaDiem||'') + ' ' + (b.tacGia||'') + ' ' + b.chuDe).toLowerCase();
+                if (!haystack.includes(q)) return false;
+            }
+            return true;
+        });
+        list.sort((a, b) => currentSort === 'moi'
+            ? new Date(b.ngay) - new Date(a.ngay)
+            : new Date(a.ngay) - new Date(b.ngay));
+        return list;
+    }
+
+    // ===== FORMAT NGÀY =====
+    function formatDate(s) {
+        const d = new Date(s);
+        return `${String(d.getDate()).padStart(2,'0')}/${String(d.getMonth()+1).padStart(2,'0')}/${d.getFullYear()}`;
+    }
+
+    // ===== RENDER CARDS =====
+    function render() {
+        renderTopicFilters();
+        const filtered = getFiltered();
+        const totalPages = Math.ceil(filtered.length / PER_PAGE);
+        if (currentPage > totalPages) currentPage = 1;
+        const start = (currentPage - 1) * PER_PAGE;
+        const pageItems = filtered.slice(start, start + PER_PAGE);
+
+        const grid = document.getElementById('articlesGrid');
+        const resultInfo = document.getElementById('resultInfo');
+
+        if (filtered.length === 0) {
+            grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1">
+                <i class="fa-solid fa-folder-open"></i>
+                <h3>Không tìm thấy bài viết nào</h3>
+                <p>Thử thay đổi từ khóa tìm kiếm hoặc bộ lọc.</p>
+            </div>`;
+            resultInfo.innerHTML = '';
+            document.getElementById('pagination').innerHTML = '';
+            return;
+        }
+
+        resultInfo.innerHTML = `Tìm thấy <strong>${filtered.length}</strong> bài viết` +
+            (currentSearch ? ` cho từ khóa "<strong>${currentSearch}</strong>"` : '') +
+            ` · Trang <strong>${currentPage}/${totalPages}</strong>`;
+
+        grid.innerHTML = pageItems.map(b => {
+            const hasLink = b.link && b.link !== '#';
+            const tag = hasLink ? 'a' : 'div';
+            const href = hasLink ? `href="${b.link}"` : '';
+            const cursorStyle = hasLink ? '' : 'style="cursor:default"';
+            return `
+            <${tag} ${href} ${cursorStyle} class="article-item">
+                <div class="article-thumb">
+                    <span class="article-type type-${b.loai}">${TYPE_LABELS[b.loai]}</span>
+                    <img src="${b.anh}" alt="${b.tieuDe}" loading="lazy">
+                </div>
+                <div class="article-body-c">
+                    <div class="article-cat">${b.chuDe}${b.diaDiem ? ' · ' + b.diaDiem : ''}</div>
+                    <h3 class="article-title-c">${b.tieuDe}</h3>
+                    <p class="article-desc">${b.moTa}</p>
+                    <div class="article-foot">
+                        <span class="date"><i class="fa-regular fa-calendar"></i> ${formatDate(b.ngay)}</span>
+                        ${hasLink ? '<span class="readmore">Đọc thêm <i class="fa-solid fa-arrow-right"></i></span>' : '<span style="opacity:0.5">Sắp đăng</span>'}
+                    </div>
+                </div>
+            </${tag}>`;
+        }).join('');
+
+        renderPagination(totalPages);
+        window.scrollTo({ top: document.querySelector('.tabs-bar').offsetTop - 100, behavior: 'smooth' });
+    }
+
+    function renderPagination(totalPages) {
+        const pag = document.getElementById('pagination');
+        if (totalPages <= 1) { pag.innerHTML = ''; return; }
+        let html = `<button class="page-btn" ${currentPage === 1 ? 'disabled' : ''} onclick="goPage(${currentPage-1})"><i class="fa-solid fa-chevron-left"></i></button>`;
+        for (let i = 1; i <= totalPages; i++) {
+            html += `<button class="page-btn ${i === currentPage ? 'active' : ''}" onclick="goPage(${i})">${i}</button>`;
+        }
+        html += `<button class="page-btn" ${currentPage === totalPages ? 'disabled' : ''} onclick="goPage(${currentPage+1})"><i class="fa-solid fa-chevron-right"></i></button>`;
+        pag.innerHTML = html;
+    }
+
+    function goPage(p) { currentPage = p; render(); }
+
+    // ===== TAB SWITCHING =====
+    function updateTabUI() {
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.classList.toggle('active', btn.dataset.tab === currentTab);
+        });
+        const titles = {
+            'all': ['Trung tâm Tin tức & Hoạt động', 'Tổng hợp đầy đủ tin tức, dự án và bài phân tích chính sách của Viện IDEP'],
+            'tin-tuc': ['Tin tức & Sự kiện', 'Cập nhật các hoạt động, hội thảo, hợp tác mới nhất của Viện'],
+            'du-an': ['Dự án', 'Các đề tài, dự án tư vấn đã và đang được Viện triển khai'],
+            'chuyen-gia': ['Tiếng nói Chuyên gia', 'Phân tích & Phản biện Chính sách Đất đai – Quy hoạch từ lãnh đạo, chuyên gia của Viện']
+        };
+        document.getElementById('pageTitle').textContent = titles[currentTab][0];
+        document.getElementById('pageDesc').textContent = titles[currentTab][1];
+    }
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            currentTab = btn.dataset.tab;
+            currentTopic = 'all';
+            currentPage = 1;
+            updateTabUI();
+            render();
+        });
+    });
+
+    // ===== SEARCH (debounce) =====
+    let searchTimer;
+    document.getElementById('searchInput').addEventListener('input', e => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(() => {
+            currentSearch = e.target.value.trim();
+            currentPage = 1;
+            render();
+        }, 300);
+    });
+
+    // ===== SORT =====
+    document.getElementById('sortSelect').addEventListener('change', e => {
+        currentSort = e.target.value;
+        render();
+    });
+
+    // ===== INIT =====
+    updateCounts();
+    updateTabUI();
+    render();
+</script>
+
+</body>
+</html>
